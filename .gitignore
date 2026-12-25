@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+aplicativo/pronto/
+aplicativo/montado/
+.vulto-editors/
+*.key
+*.db
+*.pem
+*.log
+*.mp4
+*.mov
